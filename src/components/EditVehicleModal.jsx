@@ -140,16 +140,16 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
       onClick={handleClose}
     >
       <div
-        className={`bg-gray-100 rounded-lg shadow-xl w-full max-w-md transition-all duration-200 ${
+        className={`bg-white rounded-lg shadow-xl w-full max-w-md transition-all duration-200 ${
           isAnimating ? "scale-100 opacity-100" : "scale-95 opacity-0"
         }`}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="p-4 border-b flex justify-between items-center">
+        <div className="p-4 border-b border-gray-200 flex justify-between items-center">
           <h2 className="text-lg font-semibold text-gray-800">Edit Vehicle</h2>
           <button
             onClick={handleClose}
-            className="text-gray-500 hover:text-gray-800"
+            className="text-gray-500 hover:text-gray-800 transition-colors"
           >
             <Lucide.X size={20} />
           </button>
@@ -174,7 +174,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
                 name="vehicle_type"
                 value={formData.vehicle_type}
                 onChange={handleChange}
-                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer"
+                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer bg-white text-gray-900"
               >
                 <option>Car</option>
                 <option>Motorcycle</option>
@@ -192,7 +192,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
                 name="transmission_type"
                 value={formData.transmission_type}
                 onChange={handleChange}
-                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer"
+                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer bg-white text-gray-900"
               >
                 <option>Automatic</option>
                 <option>Manual</option>
@@ -214,7 +214,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
               value={formData.brand}
               onChange={handleChange}
               required
-              className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer"
+              className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer bg-white text-gray-900"
             >
               <option value="" disabled>
                 Select a brand
@@ -242,7 +242,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
                 value={formData.model}
                 onChange={handleChange}
                 required
-                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer"
+                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer bg-white text-gray-900"
               />
             </div>
             <div>
@@ -258,7 +258,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
                 value={formData.year}
                 onChange={handleChange}
                 required
-                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer"
+                className="w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm p-1 cursor-pointer bg-white text-gray-900"
               >
                 {generateYearOptions().map((year) => (
                   <option key={year} value={year}>
@@ -284,7 +284,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
               onChange={handleChange}
               required
               placeholder="e.g., 50000"
-              className="p-1 cursor-pointer w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm"
+              className="p-1 cursor-pointer w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm bg-white text-gray-900 placeholder-gray-400"
             />
           </div>
 
@@ -302,7 +302,7 @@ const EditVehicleModal = ({ isOpen, onClose, onSuccess, vehicle }) => {
               value={formData.description}
               onChange={handleChange}
               placeholder="Any notes about the vehicle..."
-              className="p-1 cursor-pointer w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm"
+              className="p-1 cursor-pointer w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 text-sm bg-white text-gray-900 placeholder-gray-400"
             ></textarea>
           </div>
 
